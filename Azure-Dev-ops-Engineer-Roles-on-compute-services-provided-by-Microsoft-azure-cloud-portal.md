@@ -1,4 +1,4 @@
-Sure! Here's a brief breakdown of **Compute Services** in **Azure** from the perspective of an **Azure DevOps Engineer** role:
+ **Compute Services** in **Azure** from the perspective of an **Azure DevOps Engineer** role:
 
 As an Azure DevOps Engineer, you would be heavily involved in managing and automating infrastructure for applications and services using various **Azure Compute Services**. These services provide the computing resources that applications need to run and scale effectively. Let's look at the most relevant ones:
 
